@@ -1,0 +1,12 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+out/
+data/*.csv
+*.log
+
+# Course materials and submission files (not part of the application)
+task_description
+*.docx
